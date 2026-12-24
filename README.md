@@ -1,6 +1,6 @@
 <img src="assets/images/Profile.jpg" width="220" style="border-radius: 50%;">
 
-Hi! I'm Thulaganyo Phala, T.S. for short. I'm a technologist based in the rolling hills of Serowe, Botswana. Below you will find my work that tackles, infrastructure and engineering solutions to tackle digital inclusion in my home.
+Hi! Phala. I'm a technologist based in the rolling hills of Serowe.
 
 📧 Email: [phalathulaganyo@gmail.com](mailto:phalathulaganyo@gmail.com)  \
 🔗 LinkedIn: [linkedin.com/in/thulaganyo-phala-sehuhula](https://www.linkedin.com/in/thulaganyo-phala-sehuhula)  \
